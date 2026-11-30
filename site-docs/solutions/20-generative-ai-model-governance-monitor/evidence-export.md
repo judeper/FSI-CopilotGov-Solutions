@@ -34,7 +34,7 @@ Records the validation scope and findings adapted for vendor-supplied or platfor
 **Schema fields**
 
 - `modelId`
-- `validationApproach` — adapted SR 11-7 / OCC 2011-12 scope description
+- `validationApproach` — validation scope description; may cite SR 11-7 / OCC 2011-12 principles where the firm has adopted them as internal policy
 - `conceptualSoundnessNotes`
 - `outputTestingScope`
 - `limitationsLog`
@@ -103,17 +103,17 @@ Each artifact is written as a JSON file with a SHA-256 companion file (`.sha256`
 
 | Control | Primary Evidence | How GMG Supports Compliance |
 |---------|------------------|-----------------------------|
-| 3.8a | `copilot-model-inventory`, `validation-summary`, `content-safety-and-guardrails` | Documents model registration, validation scope, and guardrail posture adapted for generative AI under the SR 11-7 / OCC 2011-12 interim approach |
+| 3.8a | `copilot-model-inventory`, `validation-summary`, `content-safety-and-guardrails` | Documents model registration, validation scope, and guardrail posture for generative AI. SR 26-2 / OCC Bulletin 2026-13 places generative AI outside its scope; firms that apply SR 11-7 / OCC 2011-12 principles do so as internal policy |
 | 3.8 | `copilot-model-inventory`, `validation-summary`, `content-safety-and-guardrails` | Helps meet AI model governance and risk assessment expectations for vendor-supplied and platform-hosted models |
-| 3.1 | `copilot-model-inventory`, `content-safety-and-guardrails` | Provides material to support AI acceptable use review by referencing intended use, materiality, and guardrail expectations |
-| 3.11 | `third-party-due-diligence` | Aids in third-party AI provider review cadence for Microsoft and approved model providers |
-| 3.12 | `ongoing-monitoring-log`, `content-safety-and-guardrails` | Records monitoring observations, guardrail exceptions, and escalation references for AI incident response workflows |
+| 3.1 | `copilot-model-inventory`, `content-safety-and-guardrails` | Indirect only: records intended use and guardrail settings for acceptable use review. Control 3.1 covers Copilot audit logging, which GMG doesn't collect |
+| 3.11 | `third-party-due-diligence` | Indirect only: records AI provider reviews for Microsoft and other providers the firm uses. Vendor risk management is Control 1.10; check Control 3.11's scope before relying on this row |
+| 3.12 | `ongoing-monitoring-log`, `content-safety-and-guardrails` | Records monitoring observations, guardrail exceptions, and escalation references as hashed sample evidence. Incident reporting is Control 4.9 |
 
 ## Microsoft Learn References
 
 - [Foundry Models sold directly by Azure](https://learn.microsoft.com/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) — Microsoft Learn, last updated 2026-04-17; states that models sold directly by Azure include Azure OpenAI models and selected models from top providers.
-- [What is Azure AI Content Safety?](https://learn.microsoft.com/azure/ai-services/content-safety/overview) — Microsoft Learn, last updated 2025-09-16; documents Content Safety APIs for moderation, Prompt Shields, groundedness detection, and protected-material detection.
+- [What is Azure AI Content Safety?](https://learn.microsoft.com/azure/ai-services/content-safety/overview) — Microsoft Learn; documents Content Safety APIs for moderation, Prompt Shields, protected-material detection, and groundedness detection (preview; retires April 30, 2027 in Azure AI Content Safety and Azure OpenAI).
 
 ## Examiner Notes
 
-The evidence package is recommended to be reviewed alongside the firm's broader model risk management policy, the Copilot acceptable use policy, the content safety and guardrail standard, and the third-party risk management framework. GMG does not on its own satisfy SR 11-7 / OCC Bulletin 2011-12, NIST AI RMF 1.0, or ISO/IEC 42001 obligations; firms should validate that the artifacts complete the evidence set required by their internal program.
+The evidence package is recommended to be reviewed alongside the firm's broader model risk management policy, the Copilot acceptable use policy, the content safety and guardrail standard, and the third-party risk management framework. GMG does not on its own meet a firm's model risk or AI governance program, or any framework the firm adopts, such as NIST AI RMF 1.0 or ISO/IEC 42001. SR 26-2 / OCC Bulletin 2026-13 replaced SR 11-7 / OCC Bulletin 2011-12, places generative AI outside its scope and sets no enforceable requirements; firms should validate that the artifacts complete the evidence set required by their internal program.
