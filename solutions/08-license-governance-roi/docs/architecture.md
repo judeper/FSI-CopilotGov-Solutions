@@ -131,7 +131,7 @@ Organizations may choose between individual pay-as-you-go billing (metered per C
 
 ### Azure Cost Management Integration Pattern
 
-PAYG charges for Copilot appear in the linked Azure subscription and are visible through Azure Cost Management. This solution documents the tagging and filtering conventions recommended for financial-services organizations, including the use of the `m365copilotchat` cost-tracking tag, departmental cost-center tags, and budget alert rules. Budget alerts help meet OCC 2011-12 expectations for technology expense oversight by notifying governance teams when consumption approaches defined thresholds; they do not enforce a hard budget limit or prevent usage beyond the budget.
+PAYG charges for Copilot appear in the linked Azure subscription and are visible through Azure Cost Management. This solution documents the tagging and filtering conventions recommended for financial-services organizations, including the use of the `m365copilotchat` cost-tracking tag, departmental cost-center tags, and budget alert rules. Budget alerts help governance teams oversee technology expense by notifying them when consumption approaches defined thresholds; they do not enforce a hard budget limit or prevent usage beyond the budget.
 
 ### High-Usage User Visibility and Alerting
 
@@ -139,7 +139,7 @@ High-volume credit consumption may indicate productive adoption, shadow workflow
 
 ### Departmental Chargeback and Showback Model
 
-For institutions that allocate technology costs to business units, this solution documents a chargeback and showback model that apportions PAYG and capacity pack costs by department based on user-level consumption data. The model supports compliance with SOX 404 expectations for cost allocation traceability and helps meet OCC 2011-12 governance requirements for technology expense reporting to business-line management.
+For institutions that allocate technology costs to business units, this solution documents a chargeback and showback model that apportions PAYG and capacity pack costs by department based on user-level consumption data. The model supports compliance with SOX 404 expectations for cost allocation traceability and helps with technology expense reporting to business-line management.
 
 > **Note:** All patterns described in this section are documentation-first governance scaffolds. They do not configure billing policies, create Azure budget alerts, or connect to live cost-management APIs. Implementation requires manual configuration in the Microsoft 365 admin center and Azure portal following the documented patterns.
 

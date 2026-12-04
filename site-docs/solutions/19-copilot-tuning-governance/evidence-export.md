@@ -78,7 +78,7 @@ For regulated deployments, this artifact helps demonstrate that model risk manag
 
 ## Retention Note
 
-Regulated tier deployments retain evidence for 2555 days and should preserve examiner-ready exports for OCC Bulletin 2011-12 (SR 11-7) review, legal hold support, and supervisory follow-up. Institutions should align final retention with their records schedule and legal guidance.
+Regulated tier deployments retain evidence for 2555 days and should preserve examiner-ready exports for model risk review under the firm's own policy, legal hold support, and supervisory follow-up. Institutions should align final retention with their records schedule and legal guidance. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 ## Example Export
 

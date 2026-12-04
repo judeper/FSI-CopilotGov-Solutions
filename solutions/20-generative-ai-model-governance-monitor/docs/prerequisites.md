@@ -46,7 +46,7 @@ Use least-privilege role assignments appropriate to the live integration scope w
 
 Operators are recommended to gather the following before completing tier-specific reviews:
 
-- Federal Reserve SR 11-7 and OCC Bulletin 2011-12 supervisory guidance
+- The firm's own model risk management policy, since OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) does not cover generative AI
 - SR 26-2 / OCC Bulletin 2026-13 — note the explicit generative AI exclusion
 - NIST AI RMF 1.0
 - ISO/IEC 42001

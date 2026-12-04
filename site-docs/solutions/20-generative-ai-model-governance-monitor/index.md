@@ -6,7 +6,7 @@
 
 ## Overview
 
-The Generative AI Model Governance Monitor (GMG) provides a documentation-first model risk management (MRM) monitoring framework for Microsoft 365 Copilot, Microsoft 365 Copilot Chat and agents, Microsoft Foundry projects, Azure OpenAI or Foundry model deployments, and approved Foundry partner or community model sources. It applies Federal Reserve SR 11-7 / OCC Bulletin 2011-12 model risk principles to fill the generative AI exclusion in SR 26-2 / OCC Bulletin 2026-13. The solution helps organizations register in-scope generative AI models in the model inventory, document validation scope adapted for vendor-supplied and platform-hosted generative models, record ongoing monitoring observations, record content safety and guardrail posture, and maintain third-party due diligence evidence for Microsoft and other approved model providers. GMG supports compliance with SR 11-7 / OCC Bulletin 2011-12 (interim genAI principles), the NIST AI Risk Management Framework 1.0, and ISO/IEC 42001 expectations for AI management systems.
+The Generative AI Model Governance Monitor (GMG) provides a documentation-first model risk management (MRM) monitoring framework for Microsoft 365 Copilot, Microsoft 365 Copilot Chat and agents, Microsoft Foundry projects, Azure OpenAI or Foundry model deployments, and approved Foundry partner or community model sources. It organizes model risk evidence for these generative AI systems under the firm's own model risk management policy. The solution helps organizations register in-scope generative AI models in the model inventory, document validation scope adapted for vendor-supplied and platform-hosted generative models, record ongoing monitoring observations, record content safety and guardrail posture, and maintain third-party due diligence evidence for Microsoft and other approved model providers. GMG supports compliance with the NIST AI Risk Management Framework 1.0 and ISO/IEC 42001 expectations for AI management systems. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 ## What This Solution Monitors
 
@@ -21,7 +21,7 @@ The Generative AI Model Governance Monitor (GMG) provides a documentation-first 
 | Capability | Description |
 |------------|-------------|
 | Generative AI model inventory pattern | Documents how to register Copilot, Foundry, Azure OpenAI, and approved partner/community model sources in the firm's model inventory; the script emits representative sample inventory records |
-| Validation scope guidance | Provides an SR 11-7 / OCC 2011-12 validation scope adapted for vendor-supplied and platform-hosted generative models with limited transparency |
+| Validation scope guidance | Provides a validation scope under the firm's model risk policy, adapted for vendor-supplied and platform-hosted generative models with limited transparency |
 | Ongoing monitoring log | Records sampling cadence, escalation thresholds, and drift indicators for output review |
 | Content safety and guardrails | Records Azure AI Content Safety, Prompt Shields, groundedness, protected-material, filter-threshold, exception, and review-cadence evidence where applicable |
 | Third-party due diligence | Records vendor governance evidence reviewed from Microsoft and other approved providers (SOC reports, Responsible AI documentation, transparency notes, and provider attestations) on a periodic cadence |
@@ -63,8 +63,8 @@ The solution uses PowerShell scripts for deployment, monitoring, and evidence ex
 | Tier | Inventory Review | Validation Required | Monitoring Cadence | Third-Party Review |
 |------|------------------|---------------------|--------------------|--------------------|
 | baseline | Annual | Documented attestation | Quarterly | Annual |
-| recommended | Semi-annual | Adapted SR 11-7 validation | Monthly | Semi-annual |
-| regulated | Quarterly | Adapted SR 11-7 validation + independent challenge | Continuous (sampled) | Quarterly |
+| recommended | Semi-annual | Validation under the firm's model risk policy | Monthly | Semi-annual |
+| regulated | Quarterly | Validation under the firm's model risk policy + independent challenge | Continuous (sampled) | Quarterly |
 
 ## Evidence Export
 
@@ -92,8 +92,8 @@ The solution exports five evidence artifacts (JSON + SHA-256 companion files):
 
 GMG supports compliance with the following regulatory and standards frameworks:
 
-- **SR 26-2 / OCC Bulletin 2026-13** — supersedes SR 11-7 and OCC Bulletin 2011-12 for traditional models; explicitly excludes generative AI from its scope. GMG documents Copilot and other tenant-approved generative AI model governance separately so firms can show how they continue to apply model-risk discipline to generative AI during the exclusion period.
-- **Federal Reserve SR 11-7 / OCC Bulletin 2011-12 (interim genAI principles)** — continues to be applied to generative AI per supervisory guidance until a successor framework is issued. GMG aids in meeting the inventory, validation, and ongoing monitoring elements of SR 11-7 / OCC 2011-12 for Copilot, Foundry, Azure OpenAI, and approved provider model deployments.
+- **Federal Reserve SR 26-2 / OCC Bulletin 2026-13 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope)** — GMG documents Copilot and other tenant-approved generative AI model governance separately so firms can show how they apply model-risk discipline to generative AI under their own policies.
+- **The firm's own model risk management policy** — because OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) does not cover generative AI, a firm that applies model risk discipline to generative AI can do so under its own policy. GMG helps with the inventory, validation, and ongoing monitoring elements of that policy for Copilot, Foundry, Azure OpenAI, and approved provider model deployments.
 - **NIST AI RMF 1.0** — GMG records align with the Govern, Map, Measure, and Manage functions for vendor-supplied and platform-hosted generative AI systems.
 - **ISO/IEC 42001** — GMG evidence supports the AI management system control set for inventory, risk assessment, guardrail review, and supplier management.
 
@@ -111,7 +111,7 @@ Future versions may add:
 - Live Microsoft Foundry, Azure OpenAI, Microsoft Purview, Azure AI Content Safety, or Microsoft Graph integration for inventory metadata, AI interaction audit events, guardrail configuration, usage, and incident telemetry
 - Automated retrieval of Microsoft and approved provider attestations, Responsible AI documentation, transparency notes, and content safety configuration references
 - Direct emission of validation findings to the model risk committee workflow
-- Alignment updates if a successor framework supersedes the SR 11-7 / OCC 2011-12 interim approach for generative AI
+- Alignment updates if the agencies issue model risk guidance that covers generative AI
 
 ## License and Contributing
 

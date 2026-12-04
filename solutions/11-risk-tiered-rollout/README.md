@@ -127,7 +127,7 @@ See [docs/prerequisites.md](docs/prerequisites.md) for full prerequisites and op
 
 This solution supports compliance with the following regulatory references when implemented with tenant-specific controls and operating procedures:
 
-- OCC 2011-12 for phased deployment discipline, change approvals, and issue escalation
+- OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope): not a basis for rollout controls; phased deployment discipline, change approvals, and issue escalation support the firm's own change management policy
 - FINRA 3110 for supervisor readiness, controlled rollout of regulated-role users, and retained approval records
 - DORA for resilient change management, operational traceability, and evidence retention for higher-risk waves
 

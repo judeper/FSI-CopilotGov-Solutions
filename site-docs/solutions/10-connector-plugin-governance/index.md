@@ -154,7 +154,7 @@ Key deployment stages:
 | Regulation | Governance relevance | How this solution supports compliance with the requirement |
 |------------|----------------------|------------------------------------------------------------|
 | FINRA 3110 | Supervisory controls should cover technology-driven workflows and the external services they invoke. | Provides evidence that connector and plugin use is inventoried, approved, and monitored within a supervisory workflow. |
-| OCC 2011-12 | Third-party relationships require risk assessment, ongoing monitoring, and governance escalation. | Classifies connector risk, records review decisions, and highlights unresolved approvals that need operational follow-up. |
+| OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) | Covers model risk, including vendor and other third-party models; third-party relationship risk for connectors and plugins falls under the firm's own third-party risk policy. | Classifies connector risk, records review decisions, and highlights unresolved approvals that need operational follow-up. |
 | DORA | ICT third-party dependencies and critical data flows must be documented and governed. | Records cross-boundary data-flow attestations and highlights where the DORA third-party register still needs manual reconciliation. |
 
 ## Evidence Export

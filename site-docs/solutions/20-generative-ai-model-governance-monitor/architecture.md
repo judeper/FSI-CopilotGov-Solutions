@@ -2,7 +2,7 @@
 
 ## Solution Overview
 
-The Generative AI Model Governance Monitor (GMG) provides a documentation-first model risk management (MRM) monitoring pattern for Microsoft 365 Copilot, Copilot Chat and agents, Microsoft Foundry projects, Azure OpenAI or Foundry model deployments, and approved Foundry partner or community model sources. It applies Federal Reserve SR 11-7 / OCC Bulletin 2011-12 principles to generative AI systems during the period in which SR 26-2 / OCC Bulletin 2026-13 explicitly excludes generative AI from its scope.
+The Generative AI Model Governance Monitor (GMG) provides a documentation-first model risk management (MRM) monitoring pattern for Microsoft 365 Copilot, Copilot Chat and agents, Microsoft Foundry projects, Azure OpenAI or Foundry model deployments, and approved Foundry partner or community model sources. It organizes model risk evidence for these generative AI systems under the firm's own model risk management policy. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 ## Component Diagram
 
@@ -94,7 +94,7 @@ These integrations are documented but not implemented in v0.1.3:
 
 ## Regulatory Alignment Notes
 
-GMG is designed to support compliance with SR 11-7 / OCC Bulletin 2011-12 model-risk principles for generative AI, which continue to be applied as interim guidance after SR 26-2 / OCC Bulletin 2026-13 excluded generative AI from its scope. The solution does not on its own constitute model validation; it organizes the artifacts the model risk officer and validation team need to perform that work.
+GMG is designed to support the firm's own model risk management policy for generative AI, which OCC Bulletin 2026-13 / Federal Reserve SR 26-2 places outside its scope. The solution does not on its own constitute model validation; it organizes the artifacts the model risk officer and validation team need to perform that work.
 
 ## Microsoft Learn References
 

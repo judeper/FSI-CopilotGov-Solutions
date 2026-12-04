@@ -112,7 +112,7 @@ The dashboard supports compliance with these regulations by surfacing consolidat
 | FINRA 4511 | Highlights books and records evidence freshness and cross-references upstream export packages used to support supervisory record retention. |
 | FINRA 3110 | Summarizes supervision control posture and implementation gaps for executive and compliance review. |
 | SEC 17a-4 | Provides dashboard export references, evidence timestamps, and coverage mapping that support records retention and examination package assembly. |
-| OCC 2011-12 | Tracks maturity score trends, model governance coverage, and readiness reporting for risk and control committees. |
+| OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) | Tracks maturity score trends, model governance coverage, and readiness reporting for risk and control committees; the generative AI models behind Copilot are outside this guidance's scope. |
 | DORA | Consolidates operational resilience and governance evidence into a single coverage matrix for EU-regulated reporting. |
 | GLBA 501(b) | Surfaces control coverage and evidence freshness relevant to governance, safeguards monitoring, and attestation packages. |
 

@@ -42,9 +42,9 @@ This solution is scoped to Conditional Access controls for Copilot access. It de
 
 ## Regulatory context
 
-### OCC 2011-12
+### OCC Bulletin 2026-13 / Federal Reserve SR 26-2
 
-OCC 2011-12 expects banks to govern third-party technology with strong access control, change management, and ongoing monitoring. This solution supports compliance with those expectations by documenting who can access Copilot, how approved baselines are maintained, and how unauthorized policy changes are detected.
+This guidance covers model risk management, not access control or change management for Copilot. This solution helps a firm document who can access Copilot, how approved baselines are maintained, and how unauthorized policy changes are detected, as evidence for its own access control and change management policies. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 ### FINRA 3110
 
@@ -133,7 +133,7 @@ See `docs\deployment-guide.md` for the detailed workflow.
 |---------|-----------|-------------|----------|
 | `2.3` | Copilot access control and Conditional Access enforcement | OCC 2011-12, FINRA 3110, DORA Article 9 | `ca-policy-state.json`, `drift-alert-summary.json` |
 | `2.6` | Change oversight, exception governance, and policy drift review for Copilot access controls | OCC 2011-12, FINRA 3110 | `drift-alert-summary.json`, `access-exception-register.json` |
-| `2.9` | Device compliance requirements for Copilot sessions | OCC 2011-12, DORA Article 9 | `ca-policy-state.json`, `drift-alert-summary.json` |
+| `2.9` | Device compliance requirements for Copilot sessions | DORA Article 9 | `ca-policy-state.json`, `drift-alert-summary.json` |
 
 ## Regulatory Alignment
 

@@ -8,7 +8,7 @@
 
 ## Overview
 
-The DORA Operational Resilience Monitor (DRM) provides an operational-resilience monitoring and evidence pattern for Microsoft 365 Copilot in regulated financial-services environments. The repository implementation uses a local stub or operator-supplied sample payload for Copilot-dependent service health, classifies ICT incidents against a DORA-aligned incident taxonomy, records resilience test evidence, and publishes operational-risk dashboard feeds that can be consumed by solution 12-regulatory-compliance-dashboard. DRM supports compliance with DORA, OCC 2011-12, and the FFIEC IT Handbook by improving visibility, escalation readiness, and evidence quality for Copilot dependencies.
+The DORA Operational Resilience Monitor (DRM) provides an operational-resilience monitoring and evidence pattern for Microsoft 365 Copilot in regulated financial-services environments. The repository implementation uses a local stub or operator-supplied sample payload for Copilot-dependent service health, classifies ICT incidents against a DORA-aligned incident taxonomy, records resilience test evidence, and publishes operational-risk dashboard feeds that can be consumed by solution 12-regulatory-compliance-dashboard. DRM supports compliance with DORA and the FFIEC IT Handbook by improving visibility, escalation readiness, and evidence quality for Copilot dependencies.
 
 ## What This Solution Monitors
 
@@ -109,7 +109,7 @@ Deploy DRM by selecting the target governance tier, generating the deployment ma
 
 ## Regulatory Alignment
 
-DRM supports compliance with DORA Art. 17 by organizing ICT incident-management monitoring and escalation records, DORA Art. 18 by documenting selected severity-classification criteria, and DORA Art. 19 by preparing reporting-package evidence for regulated-tier review. Resilience-test evidence maps to DORA Art. 24-26 and control 4.10 rather than Art. 17. DRM also supports compliance with OCC 2011-12 resilience and governance expectations by preserving documented monitoring, escalation, and challenge records for technology dependencies, and it aligns with the FFIEC IT Handbook focus on operations management, business continuity, incident response, and examiner-ready evidence.
+DRM supports compliance with DORA Art. 17 by organizing ICT incident-management monitoring and escalation records, DORA Art. 18 by documenting selected severity-classification criteria, and DORA Art. 19 by preparing reporting-package evidence for regulated-tier review. Resilience-test evidence maps to DORA Art. 24-26 and control 4.10 rather than Art. 17. DRM also preserves documented monitoring, escalation, and challenge records for technology dependencies, and it aligns with the FFIEC IT Handbook focus on operations management, business continuity, incident response, and examiner-ready evidence.
 
 ## Evidence Export
 
