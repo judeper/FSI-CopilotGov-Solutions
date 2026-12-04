@@ -108,7 +108,7 @@ This weighting increases the impact of data hygiene, permission governance, and 
 - FINRA 3110 emphasis is reflected in stronger weight on repeatable supervision, deployment logging, and exception tracking.
 - SEC records retention expectations influence control 1.7 evidence retention settings, especially in the regulated tier.
 - GLBA 501(b) and FFIEC expectations are reflected in data exposure, least privilege, and governance evidence outputs.
-- OCC 2011-12 considerations inform the emphasis on documented scoring inputs, deployment logging, and remediation traceability.
+- OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope): documented scoring inputs, deployment logging, and remediation traceability help a firm explain the readiness score under its own policies.
 
 ## Tier Differences
 

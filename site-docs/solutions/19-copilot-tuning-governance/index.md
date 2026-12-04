@@ -19,7 +19,7 @@ Configuration tiers document governance postures for eligible preview tenants: b
 - Risk assessment gate patterns for pre-tuning data review and post-tuning validation
 - Tiered governance configuration: disabled, approval-gated, and full model risk management
 - Evidence export packages for tuning-requests, model-inventory, and risk-assessments
-- Alignment with model risk management frameworks referenced by OCC Bulletin 2011-12 (SR 11-7)
+- Model risk management patterns for tuned models under the firm's own policy; OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) does not cover them
 
 ## Scope Boundaries
 
@@ -84,7 +84,7 @@ Use this solution before expanding Copilot Tuning beyond approved preview partic
 
 ## Regulatory Alignment
 
-This solution supports compliance with GLBA 501(b), OCC Bulletin 2011-12 (SR 11-7), Interagency AI Guidance (2023), and the EU AI Act by documenting repeatable governance patterns for Copilot Tuning request approval, model inventory tracking, risk assessment gates, and evidence export. It is designed to help regulated institutions demonstrate governance intent, model risk oversight, and examiner-ready recordkeeping without making absolute compliance claims.
+This solution supports compliance with GLBA 501(b), Interagency AI Guidance (2023), and the EU AI Act by documenting repeatable governance patterns for Copilot Tuning request approval, model inventory tracking, risk assessment gates, and evidence export. It is designed to help regulated institutions demonstrate governance intent, model risk oversight under their own policies, and examiner-ready recordkeeping without making absolute compliance claims. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 ## Evidence Export
 
@@ -100,6 +100,6 @@ Each JSON artifact is written with a companion `.sha256` file so control evidenc
 
 - The scripts use implementation stubs and sample data until tenant-specific integration with supported Microsoft 365 admin center, Agent Builder in Microsoft 365 Copilot, or Microsoft Agent 365 experiences is designed and implemented.
 - Copilot Tuning is an early access preview capability; availability depends on Microsoft rollout, tenant eligibility, admin center visibility, and public-preview requirements that are subject to change.
-- Model risk assessment patterns are documented but do not replace institutional model validation programs required by SR 11-7.
+- Model risk assessment patterns are documented but do not replace the firm's own model validation program.
 - Tuning approval workflow patterns are documented but require Power Automate or equivalent implementation for production use.
 - The open-source / external base-model admin control (allow or block non-Microsoft base models for tuning) is a real Copilot Tuning governance lever not yet covered by this solution's monitoring or approval patterns.

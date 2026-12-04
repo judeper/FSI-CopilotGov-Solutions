@@ -6,11 +6,11 @@
 
 ## Overview
 
-License Governance and ROI Tracker helps financial-services teams monitor Copilot license assignment quality, identify inactive seats, document business-value indicators, and prepare reallocation recommendations for management review. The solution is designed for institutions that need disciplined seat planning, cost allocation support, and repeatable evidence packages that support compliance with OCC 2011-12 and SOX 404 expectations.
+License Governance and ROI Tracker helps financial-services teams monitor Copilot license assignment quality, identify inactive seats, document business-value indicators, and prepare reallocation recommendations for management review. The solution is designed for institutions that need disciplined seat planning, cost allocation support, and repeatable evidence packages that support compliance with SOX 404 expectations.
 
 The implementation is intentionally documentation-first for Power BI assets. The PowerShell scripts define the deployment, monitoring, and evidence packaging flow, while the architecture and deployment guides document how a customer-owned Power BI dataset should be configured.
 
-Beginning January 2025, Microsoft introduced consumption-based pricing for Copilot features including pay-as-you-go Copilot Credits (metered per credit) and prepaid Copilot Studio capacity packs (25,000 Copilot Credits per month per pack). The Copilot Studio pay-as-you-go meter is billed at $0.01 per Copilot Credit. This solution documents governance patterns for billing policy assignment by security group, distribution group, or entire tenant, Azure Cost Management budget alert thresholds, high-usage user identification, and departmental chargeback models that support compliance with SOX 404 cost allocation and OCC 2011-12 technology expense oversight requirements. Budget alerts notify reviewers as spend approaches configured thresholds; they do not enforce a hard budget limit or stop usage.
+Beginning January 2025, Microsoft introduced consumption-based pricing for Copilot features including pay-as-you-go Copilot Credits (metered per credit) and prepaid Copilot Studio capacity packs (25,000 Copilot Credits per month per pack). The Copilot Studio pay-as-you-go meter is billed at $0.01 per Copilot Credit. This solution documents governance patterns for billing policy assignment by security group, distribution group, or entire tenant, Azure Cost Management budget alert thresholds, high-usage user identification, and departmental chargeback models that support compliance with SOX 404 cost allocation requirements and help with technology expense oversight. Budget alerts notify reviewers as spend approaches configured thresholds; they do not enforce a hard budget limit or stop usage.
 
 ## Detailed Features
 
@@ -136,7 +136,7 @@ The deployment flow assumes a customer-managed Power BI workspace and dataset. N
 
 ## Regulatory Alignment
 
-- OCC 2011-12: Supports compliance with governance expectations for management reporting, assumption review, and challenge over ongoing seat-assignment decisions.
+- OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope): seat-assignment reviews are not model risk management; the management reporting, assumption review, and challenge records support the firm's own governance policies.
 - SOX 404: Supports compliance with control evidence and review-traceability expectations for license allocation, monitoring, exception handling, and cost reallocation decisions.
 
 This solution also supports GLBA 501(b) safeguard requirements and the FFIEC IT Handbook by documenting license allocation controls and operational cost governance.

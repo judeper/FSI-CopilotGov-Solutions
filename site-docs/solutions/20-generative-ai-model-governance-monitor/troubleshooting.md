@@ -46,13 +46,13 @@ If export fails because the output path is invalid:
 
 ## Regulatory Mapping Questions
 
-### Why does GMG cite SR 11-7 / OCC Bulletin 2011-12 if it has been superseded?
+### Does the revised model risk management guidance cover generative AI?
 
-SR 26-2 / OCC Bulletin 2026-13 supersede SR 11-7 and OCC Bulletin 2011-12 for traditional models, but explicitly exclude generative AI from their scope. Per supervisory guidance, the SR 11-7 / OCC Bulletin 2011-12 model risk principles continue to be applied to generative AI as an interim approach. GMG documents this interim applicability so the firm can show how it maintains model-risk discipline for Copilot, Microsoft Foundry, Azure OpenAI, and approved provider model deployments during the exclusion period.
+No. The revised guidance does not cover generative AI or agentic AI models, so GMG helps a firm document how it applies model-risk discipline to Copilot, Microsoft Foundry, Azure OpenAI, and approved provider model deployments under its own model risk management policy. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
-### Does running GMG satisfy SR 11-7?
+### Does running GMG satisfy a model risk management obligation?
 
-No. GMG aids in meeting model inventory, validation, ongoing monitoring, and guardrail review elements of SR 11-7 / OCC Bulletin 2011-12 for in-scope generative AI models, but it does not on its own satisfy any regulatory obligation. The firm's model risk officer and validation team must perform their own validation work and review.
+No. GMG helps a firm document model inventory, validation, ongoing monitoring, and guardrail review for in-scope generative AI models under its own model risk management policy, but it does not on its own satisfy any regulatory obligation. The firm's model risk officer and validation team must perform their own validation work and review.
 
 ## Common Error Messages
 
